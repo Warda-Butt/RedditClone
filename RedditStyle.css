@@ -1,0 +1,76 @@
+/* General styles */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+}
+
+h1 {
+  background-color: black;
+  color: white;
+  padding: 20px;
+  margin: 0;
+}
+
+/* Section container */
+.section {
+  margin: 40px auto;
+  max-width: 400px;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: center; /* This ensures all inner content is centered */
+}
+
+/* Paragraph text */
+.section p {
+  font-size: 18px;
+  margin: 10px 0;
+  text-align: center; /* Explicitly center text inside paragraph */
+}
+
+/* Input fields */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #24292e;
+  color: white;
+  text-decoration: none;
+  transition: background 0.3s ease;
+  margin-top: 10px;
+}
+
+.btn:hover {
+  background-color: #444c56;
+}
+
+/* Link under forms */
+.section a {
+  color: skyblue; /* Changed from white to blue for better visibility */
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.section a:hover {
+  text-decoration: underline;
+}
